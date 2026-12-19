@@ -19,7 +19,10 @@
   "vars": {
     "EMAIL_SMTP_HOST": "smtp.resend.com",
     "EMAIL_SMTP_USER": "resend",
-    "EMDASH_SITE_URL": "https://marymalcarne.com"
+    "EMDASH_SITE_URL": "https://marymalcarne.com",
+    "EMAIL_SMTP_FROM": "Mary <mary@noreply.marymalcarne.com>",
+    "EMAIL_SMTP_FROM_EMAIL": "mary@noreply.marymalcarne.com",
+    "EMAIL_SMTP_REPLY_TO": "mary@marymalcarne.com",
   },
 	// Sandboxed plugins require Worker Loader, available on Workers paid plans. Uncomment to enable:
 	// "worker_loaders": [{ "binding": "LOADER" }],
