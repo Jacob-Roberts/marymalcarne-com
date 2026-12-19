@@ -16,6 +16,11 @@
 			"bucket_name": "marymalcarne-com","preview_bucket_name": "marymalcarne-com",
 		},
 	],
+  "vars": {
+    "EMAIL_SMTP_HOST": "smtp.resend.com",
+    "EMAIL_SMTP_USER": "resend",
+    "EMDASH_SITE_URL": "https://marymalcarne.com"
+  },
 	// Sandboxed plugins require Worker Loader, available on Workers paid plans. Uncomment to enable:
 	// "worker_loaders": [{ "binding": "LOADER" }],
 	// Optional: KV namespace for EmDash's object cache (reduces D1 reads).
