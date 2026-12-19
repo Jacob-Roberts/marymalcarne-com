@@ -4,7 +4,6 @@ import react from "@astrojs/react";
 import { d1, r2, kvCache } from "@emdash-cms/cloudflare";
 import { defineConfig, fontProviders } from "astro/config";
 import emdash from "emdash/astro";
-import { emdashSmtp } from "emdash-smtp";
 
 export default defineConfig({
 	output: "server",
@@ -26,7 +25,7 @@ export default defineConfig({
 			// the namespace and binding it (see wrangler.jsonc instructions):
 			objectCache: kvCache({ binding: "CACHE" }),
 			toolbar: "client",
-			plugins: [emdashSmtp()],
+			plugins: [],
 		}),
 	],
 	routeRules: {
